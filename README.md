@@ -28,8 +28,6 @@ Python · Pandas · scikit-learn
 
 Dataset: YOUR_DATASET_NAME (add the source link here).
 
-The data file is not included in this repository. Download it from the source above and place it in the project folder.
-
 ## Run locally
 
 ```bash
